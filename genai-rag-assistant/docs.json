@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Reset Password",
+    "content": "Users can reset their password from Settings > Security. Click 'Forgot Password' and follow the instructions sent to your email."
+  },
+  {
+    "title": "Account Deletion",
+    "content": "To delete your account, go to Account Settings > Delete Account. This action is permanent and cannot be undone."
+  },
+  {
+    "title": "Refund Policy",
+    "content": "Refunds are processed within 5-7 business days after the return is received. Items must be in original condition."
+  },
+  {
+    "title": "Shipping Policy",
+    "content": "Orders are shipped within 2 business days. Standard shipping takes 5-7 days, express shipping takes 1-2 days."
+  },
+  {
+    "title": "Contact Support",
+    "content": "You can contact support via email at support@example.com or call 1-800-555-1234. Our hours are 9AM-5PM EST."
+  },
+  {
+    "title": "Return Process",
+    "content": "Initiate a return from your order history. Print the prepaid label, attach it to the package, and drop it at any postal office. Return tracking is available in your account."
+  },
+  {
+    "title": "Privacy Policy",
+    "content": "We do not sell your personal data. All information is encrypted at rest and in transit. You can request data deletion by contacting privacy@example.com."
+  },
+  {
+    "title": "Payment Methods",
+    "content": "We accept Visa, Mastercard, American Express, PayPal, and Apple Pay. All transactions are secured with 256-bit encryption."
+  },
+  {
+    "title": "Discount Codes",
+    "content": "Enter your discount code at checkout. Only one code per order. Codes cannot be applied to past purchases. Expiration dates are listed on the promotion."
+  },
+  {
+    "title": "Troubleshooting Login",
+    "content": "If you can't log in, first check your email for account activation. Use 'Forgot Password' on the login page. If the issue persists, clear your browser cache or try a different browser."
+  }
+]
