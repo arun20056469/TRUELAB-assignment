@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GenAI RAG Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page-shell">
+        <section class="intro">
+            <p class="eyebrow">GitHub Pages Demo</p>
+            <h1>GenAI RAG Assistant</h1>
+            <p>
+                Ask questions from the project knowledge base. This static demo runs fully in the browser for GitHub Pages.
+            </p>
+        </section>
+
+        <section class="chat-container" aria-label="RAG assistant chat">
+            <div class="header">RAG Assistant</div>
+            <div class="messages" id="messages">
+                <div class="message assistant">
+                    <span>Ask me about password resets, account deletion, refunds, shipping, support, returns, privacy, payments, or discount codes.</span>
+                </div>
+            </div>
+            <div class="input-area">
+                <input type="text" id="userInput" placeholder="Ask me anything..." autocomplete="off">
+                <button id="sendBtn">Send</button>
+            </div>
+        </section>
+
+        <section class="notes">
+            <h2>Try these</h2>
+            <div class="chips">
+                <button class="chip" type="button">How do I reset my password?</button>
+                <button class="chip" type="button">How can I delete my account?</button>
+                <button class="chip" type="button">How do I contact support?</button>
+                <button class="chip" type="button">What is your CEO name?</button>
+            </div>
+            <p>
+                Note: the complete FastAPI version uses SentenceTransformer embeddings and OpenAI. GitHub Pages only supports static HTML, CSS, and JavaScript, so this live version uses browser-side retrieval over the same sample documents.
+            </p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
